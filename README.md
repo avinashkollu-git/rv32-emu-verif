@@ -1,7 +1,7 @@
 # rv32-emu-verif
 
 Verification of my RV32I 5-stage pipelined core
-([riscv-5stage-core](../hdl-portfolio/riscv-5stage-core)), built the way
+([riscv-5stage-core](https://github.com/avinashkollu-git/riscv-5stage-core)), built the way
 emulation and acceleration teams structure a testbench:
 
 - **UVM from scratch**, at two levels: a block-level ALU bench and a
